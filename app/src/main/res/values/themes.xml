@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema alternativo basado en Material 3 -->
+    <style name="Base.Theme.TiendaDeRopa.Material3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Puedes personalizarlo en el futuro -->
+    </style>
+
+    <style name="Theme.TiendaDeRopa.Material3" parent="Base.Theme.TiendaDeRopa.Material3" />
+</resources>
